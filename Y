@@ -1,0 +1,1 @@
+Hi, I have checked the script, and everything seems fine. I checked the inventory load script, and it returns zero records. However, the source table has 3,000 records, and those 3,000 records are already in the EXCL database. If we have an example, it will be easier to find the issue.
